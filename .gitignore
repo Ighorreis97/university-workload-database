@@ -1,0 +1,18 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.pgpass
+*.pem
+*.key
+
+# Database dumps and local logs
+*.dump
+*.backup
+*.log
+
+# OS and editor files
+.DS_Store
+__MACOSX/
+.vscode/
+.idea/

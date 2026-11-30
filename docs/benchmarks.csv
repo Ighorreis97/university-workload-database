@@ -1,0 +1,6 @@
+query,before_ms,after_ms,technique
+Q1 planned hours,1033,75,materialized view
+Q2 allocated hours,2731,192,materialized view
+Q3 individual workload,4.3,1.6,teacher-name index
+Q4 instance threshold,417,11,materialized view and index
+Q5 workload mismatch,370,33,materialized view
