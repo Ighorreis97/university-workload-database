@@ -1,5 +1,7 @@
 # University Teaching Workload & Database Optimization
 
+[Engineering portfolio](https://github.com/Ighorreis97) · PostgreSQL · database design · optimization
+
 A PostgreSQL database for university course planning, teaching workload allocation, and analytical reporting. Developed collaboratively for IV1351 — Data Storage Paradigms at KTH Royal Institute of Technology.
 
 The project moves from a conceptual model to an implemented relational database, then evaluates the performance of analytical queries using a synthetic workload of one million additional teaching allocations.
