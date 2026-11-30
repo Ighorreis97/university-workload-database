@@ -119,6 +119,11 @@ The optional third task has not been added yet. See [Task3/README.md](Task3/READ
 
 The timing data are also available as [CSV](docs/benchmarks.csv). See [provenance and scope](docs/provenance.md) for what was preserved and what remains unverified.
 
+## Further technical report notes
+
+- [Task 1 — Database design and engineering decisions](docs/task-1-report.md)
+- [Task 2 — Analytical SQL and performance experiments](docs/task-2-report.md)
+
 ## Academic context and contributors
 
 This was a collaborative project completed for IV1351 — Data Storage Paradigms at KTH Royal Institute of Technology in 2026.
