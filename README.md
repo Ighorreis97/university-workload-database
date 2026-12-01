@@ -21,6 +21,10 @@ The project moves from a conceptual model to an implemented relational database,
 
 ## Performance results
 
+![Query execution times before and after optimization](docs/query-performance.svg)
+
+Reported query times from the group's Task 2 report, visualized on a logarithmic scale. The full measurements and methods are also available in the [browser-readable technical report](docs/task-2-report.md).
+
 The group measured the following query execution times before and after optimization on the large synthetic dataset. These are historical project measurements, not guaranteed performance on another machine.
 
 | Analytical query | Before (ms) | After (ms) | Speedup | Technique |
