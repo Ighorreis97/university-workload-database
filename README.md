@@ -1,5 +1,7 @@
 # University Teaching Workload & Database Optimization
 
+[![PostgreSQL smoke test](https://github.com/Ighorreis97/university-workload-database/actions/workflows/postgres-smoke.yml/badge.svg)](https://github.com/Ighorreis97/university-workload-database/actions/workflows/postgres-smoke.yml)
+
 [Engineering portfolio](https://github.com/Ighorreis97) · PostgreSQL · database design · optimization
 
 A PostgreSQL database for university course planning, teaching workload allocation, and analytical reporting. Developed collaboratively for IV1351 — Data Storage Paradigms at KTH Royal Institute of Technology.
