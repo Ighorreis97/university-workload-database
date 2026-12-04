@@ -1,0 +1,14 @@
+name: PostgreSQL smoke test
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  database:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test original SQL in an isolated PostgreSQL 16 container
+        run: bash scripts/smoke-test.sh
