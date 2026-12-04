@@ -107,6 +107,14 @@ docs/
   provenance.md             # Scope and publication notes
 ```
 
+## Quick smoke test (Docker)
+
+```bash
+bash scripts/smoke-test.sh
+```
+
+This post-coursework, AI-assisted portfolio-maintenance script starts a disposable PostgreSQL 16 container without exposing a network port, loads the original Task 2 schema and sample data, checks the table count, allocation-limit setting and negative-value constraint, and executes the four original reporting queries. The container is removed at exit. [GitHub Actions](https://github.com/Ighorreis97/university-workload-database/actions) runs the same check. This smoke test is not a full verification of every constraint, analytical result or historical performance benchmark.
+
 ## Reproducing the experiments
 
 Use a new, disposable PostgreSQL database. The schema scripts contain `DROP TABLE ... CASCADE`, and the advanced scripts modify the dataset and create database objects. Do not execute them on a production database.
